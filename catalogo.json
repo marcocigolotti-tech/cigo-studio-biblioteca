@@ -711,7 +711,10 @@
       "classification": "Classe confermata dal docente"
     },
     "topic": "Preistoria bilingue",
-    "description": ""
+    "description": "",
+    "tags": [
+      "Materiale bilingue"
+    ]
   },
   {
     "id": "missione-preistoria-bilingue",
@@ -732,7 +735,10 @@
       "classification": "Classe confermata dal docente"
     },
     "topic": "Missione preistoria bilingue",
-    "description": ""
+    "description": "",
+    "tags": [
+      "Materiale bilingue"
+    ]
   },
   {
     "id": "mosaici-ravenna",
@@ -1109,7 +1115,14 @@
       "classification": "Classe confermata dal docente"
     },
     "topic": "Arte della Mesopotamia Lezione bilingue italiano e arabo",
-    "description": ""
+    "description": "",
+    "tags": [
+      "Materiale bilingue"
+    ],
+    "languages": [
+      "Italiano",
+      "Arabo"
+    ]
   },
   {
     "id": "Classificazione-dei-viventi-",
@@ -1151,7 +1164,14 @@
       "classification": "Classe confermata dal docente"
     },
     "topic": "Classificazione dei viventi Italiano Arabo",
-    "description": ""
+    "description": "",
+    "tags": [
+      "Materiale bilingue"
+    ],
+    "languages": [
+      "Italiano",
+      "Arabo"
+    ]
   },
   {
     "id": "cigo-english-manga-food-drink-Copia",
