@@ -1,9 +1,9 @@
 [
   {
     "id": "quiz_futurismo",
-    "title": "quiz futurismo",
+    "title": "Il Futurismo – Quiz",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/quiz_futurismo/",
@@ -14,16 +14,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "quiz futurismo",
+    "topic": "Il Futurismo – Quiz",
     "description": ""
   },
   {
     "id": "quiz-haring",
-    "title": "quiz haring",
+    "title": "Keith Haring – Quiz",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/quiz-haring/",
@@ -34,16 +35,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "quiz haring",
+    "topic": "Keith Haring – Quiz",
     "description": ""
   },
   {
     "id": "haring",
-    "title": "haring",
+    "title": "Keith Haring",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/haring/",
@@ -54,16 +56,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "haring",
+    "topic": "Keith Haring",
     "description": ""
   },
   {
     "id": "vangogh-nottestellata",
-    "title": "vangogh nottestellata",
+    "title": "Vincent van Gogh – Notte stellata",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/vangogh-nottestellata/",
@@ -74,16 +77,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "vangogh nottestellata",
+    "topic": "Vincent van Gogh – Notte stellata",
     "description": ""
   },
   {
     "id": "neoclassicismo_david",
-    "title": "neoclassicismo david",
+    "title": "Il Neoclassicismo – Jacques-Louis David",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/neoclassicismo_david/",
@@ -94,16 +98,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "neoclassicismo david",
+    "topic": "Il Neoclassicismo – Jacques-Louis David",
     "description": ""
   },
   {
     "id": "romanticismo-liberta",
-    "title": "romanticismo liberta",
+    "title": "Il Romanticismo – La Libertà che guida il popolo",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/romanticismo-liberta/",
@@ -114,16 +119,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "romanticismo liberta",
+    "topic": "Il Romanticismo – La Libertà che guida il popolo",
     "description": ""
   },
   {
     "id": "picasso-guernica-cubismo",
-    "title": "picasso guernica cubismo",
+    "title": "Picasso, Guernica e il Cubismo",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/picasso-guernica-cubismo/",
@@ -134,16 +140,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "picasso guernica cubismo",
+    "topic": "Picasso, Guernica e il Cubismo",
     "description": ""
   },
   {
     "id": "picasso-guernica",
-    "title": "picasso guernica",
+    "title": "Pablo Picasso – Guernica",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/picasso-guernica/",
@@ -154,16 +161,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "picasso guernica",
+    "topic": "Pablo Picasso – Guernica",
     "description": ""
   },
   {
     "id": "romanticismo-hayez",
-    "title": "romanticismo hayez",
+    "title": "Il Romanticismo – Francesco Hayez",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/romanticismo-hayez/",
@@ -174,16 +182,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "romanticismo hayez",
+    "topic": "Il Romanticismo – Francesco Hayez",
     "description": ""
   },
   {
     "id": "artedegenerata",
-    "title": "artedegenerata",
+    "title": "L’arte degenerata",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/artedegenerata/",
@@ -194,16 +203,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "artedegenerata",
+    "topic": "L’arte degenerata",
     "description": ""
   },
   {
     "id": "giotto-sanfrancesco",
-    "title": "giotto sanfrancesco",
+    "title": "Giotto e San Francesco",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Seconda",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/giotto-sanfrancesco/",
@@ -214,16 +224,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "giotto sanfrancesco",
+    "topic": "Giotto e San Francesco",
     "description": ""
   },
   {
     "id": "Preistoria",
     "title": "Preistoria",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Preistoria/",
@@ -234,14 +245,15 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
     "topic": "Preistoria",
     "description": ""
   },
   {
     "id": "TRIVIAL-CLASSE-1",
-    "title": "TRIVIAL CLASSE 1",
+    "title": "TriviArt – Classe prima",
     "subject": "Arte e Immagine",
     "class": "Prima",
     "type": "Quiz",
@@ -256,12 +268,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "TRIVIAL CLASSE 1",
+    "topic": "TriviArt – Classe prima",
     "description": ""
   },
   {
     "id": "TRIVIART---SPECIALE-BAROCCO",
-    "title": "TRIVIART SPECIALE BAROCCO",
+    "title": "TriviArt – Speciale Barocco",
     "subject": "Arte e Immagine",
     "class": "Da classificare",
     "type": "Quiz",
@@ -276,7 +288,7 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "TRIVIART SPECIALE BAROCCO",
+    "topic": "TriviArt – Speciale Barocco",
     "description": ""
   },
   {
@@ -321,9 +333,9 @@
   },
   {
     "id": "DELACROIX",
-    "title": "DELACROIX",
+    "title": "Eugène Delacroix",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/DELACROIX/",
@@ -334,16 +346,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "DELACROIX",
+    "topic": "Eugène Delacroix",
     "description": ""
   },
   {
     "id": "ARTE-PALEOCRISTIANA",
-    "title": "ARTE PALEOCRISTIANA",
+    "title": "L’arte paleocristiana",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/ARTE-PALEOCRISTIANA/",
@@ -354,16 +367,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "ARTE PALEOCRISTIANA",
+    "topic": "L’arte paleocristiana",
     "description": ""
   },
   {
     "id": "CIMABUE_GIOTTO",
-    "title": "CIMABUE GIOTTO",
+    "title": "Cimabue e Giotto",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Seconda",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/CIMABUE_GIOTTO/",
@@ -374,16 +388,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "CIMABUE GIOTTO",
+    "topic": "Cimabue e Giotto",
     "description": ""
   },
   {
     "id": "giotto-scrovegni-quiz",
-    "title": "giotto scrovegni quiz",
+    "title": "Giotto e la Cappella degli Scrovegni – Quiz",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Seconda",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/giotto-scrovegni-quiz/",
@@ -394,15 +409,16 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "giotto scrovegni quiz",
+    "topic": "Giotto e la Cappella degli Scrovegni – Quiz",
     "description": ""
   },
   {
     "id": "quiz-liszt-romanticismo",
-    "title": "quiz liszt romanticismo",
-    "subject": "Arte e Immagine",
+    "title": "Franz Liszt e il Romanticismo musicale – Quiz",
+    "subject": "Musica",
     "class": "Da classificare",
     "type": "Quiz",
     "status": "Da verificare",
@@ -416,12 +432,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "quiz liszt romanticismo",
+    "topic": "Franz Liszt e il Romanticismo musicale – Quiz",
     "description": ""
   },
   {
     "id": "florence-nightingale-quiz",
-    "title": "florence nightingale quiz",
+    "title": "Florence nightingale quiz",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Quiz",
@@ -436,12 +452,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "florence nightingale quiz",
+    "topic": "Florence nightingale quiz",
     "description": ""
   },
   {
     "id": "anti-social-behaviour-vocabulary",
-    "title": "anti social behaviour vocabulary",
+    "title": "Anti social behaviour vocabulary",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -456,14 +472,14 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "anti social behaviour vocabulary",
+    "topic": "Anti social behaviour vocabulary",
     "description": ""
   },
   {
     "id": "quiz-preistoria-wikimedia",
-    "title": "quiz preistoria wikimedia",
+    "title": "Quiz preistoria wikimedia",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/quiz-preistoria-wikimedia/",
@@ -474,16 +490,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "quiz preistoria wikimedia",
+    "topic": "Quiz preistoria wikimedia",
     "description": ""
   },
   {
     "id": "quiz-arte-paleocristiana",
-    "title": "quiz arte paleocristiana",
+    "title": "Quiz arte paleocristiana",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/quiz-arte-paleocristiana/",
@@ -494,16 +511,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "quiz arte paleocristiana",
+    "topic": "Quiz arte paleocristiana",
     "description": ""
   },
   {
     "id": "viaggio_arte_antica",
-    "title": "viaggio arte antica",
+    "title": "Viaggio arte antica",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/viaggio_arte_antica/",
@@ -514,14 +532,15 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "viaggio arte antica",
+    "topic": "Viaggio arte antica",
     "description": ""
   },
   {
     "id": "missione_statistica",
-    "title": "missione statistica",
+    "title": "Missione statistica",
     "subject": "Matematica",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -536,12 +555,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione statistica",
+    "topic": "Missione statistica",
     "description": ""
   },
   {
     "id": "missione-storia-476-1804",
-    "title": "missione storia 476 1804",
+    "title": "Missione storia 476 1804",
     "subject": "Storia",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -556,12 +575,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione storia 476 1804",
+    "topic": "Missione storia 476 1804",
     "description": ""
   },
   {
     "id": "missione-english-hello",
-    "title": "missione english hello",
+    "title": "Missione english hello",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -576,12 +595,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione english hello",
+    "topic": "Missione english hello",
     "description": ""
   },
   {
     "id": "holiday-activities-game",
-    "title": "holiday activities game",
+    "title": "Holiday activities game",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -596,12 +615,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "holiday activities game",
+    "topic": "Holiday activities game",
     "description": ""
   },
   {
     "id": "beach-mission-english",
-    "title": "beach mission english",
+    "title": "Beach mission english",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -616,14 +635,14 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "beach mission english",
+    "topic": "Beach mission english",
     "description": ""
   },
   {
     "id": "detective-impressionismo",
-    "title": "detective impressionismo",
+    "title": "Detective impressionismo",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/detective-impressionismo/",
@@ -634,16 +653,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "detective impressionismo",
+    "topic": "Detective impressionismo",
     "description": ""
   },
   {
     "id": "tracce-impressionismo",
-    "title": "tracce impressionismo",
+    "title": "Tracce impressionismo",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/tracce-impressionismo/",
@@ -654,16 +674,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "tracce impressionismo",
+    "topic": "Tracce impressionismo",
     "description": ""
   },
   {
     "id": "preistoria-bilingue",
-    "title": "preistoria bilingue",
+    "title": "Preistoria bilingue",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/preistoria-bilingue/",
@@ -674,16 +695,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "preistoria bilingue",
+    "topic": "Preistoria bilingue",
     "description": ""
   },
   {
     "id": "missione-preistoria-bilingue",
-    "title": "missione preistoria bilingue",
+    "title": "Missione preistoria bilingue",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/missione-preistoria-bilingue/",
@@ -694,16 +716,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "missione preistoria bilingue",
+    "topic": "Missione preistoria bilingue",
     "description": ""
   },
   {
     "id": "mosaici-ravenna",
-    "title": "mosaici ravenna",
+    "title": "Mosaici ravenna",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/mosaici-ravenna/",
@@ -714,14 +737,15 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "mosaici ravenna",
+    "topic": "Mosaici ravenna",
     "description": ""
   },
   {
     "id": "quiz-icdl-intelligenza-artificiale",
-    "title": "quiz icdl intelligenza artificiale",
+    "title": "Quiz icdl intelligenza artificiale",
     "subject": "Tecnologia",
     "class": "Da classificare",
     "type": "Quiz",
@@ -736,12 +760,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "quiz icdl intelligenza artificiale",
+    "topic": "Quiz icdl intelligenza artificiale",
     "description": ""
   },
   {
     "id": "reading-quest-english",
-    "title": "reading quest english",
+    "title": "Reading quest english",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Quiz",
@@ -756,12 +780,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "reading quest english",
+    "topic": "Reading quest english",
     "description": ""
   },
   {
     "id": "orlando-bloom-reading-quest",
-    "title": "orlando bloom reading quest",
+    "title": "Orlando bloom reading quest",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Quiz",
@@ -776,14 +800,14 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "orlando bloom reading quest",
+    "topic": "Orlando bloom reading quest",
     "description": ""
   },
   {
     "id": "Missione-Preistoria-",
     "title": "Missione Preistoria",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Missione-Preistoria-/",
@@ -794,14 +818,15 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
     "topic": "Missione Preistoria",
     "description": ""
   },
   {
     "id": "barocco-bernini-caravaggio",
-    "title": "barocco bernini caravaggio",
+    "title": "Barocco bernini caravaggio",
     "subject": "Arte e Immagine",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -816,12 +841,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "barocco bernini caravaggio",
+    "topic": "Barocco bernini caravaggio",
     "description": ""
   },
   {
     "id": "missione-barocco-terza-media",
-    "title": "missione barocco terza media",
+    "title": "Missione barocco terza media",
     "subject": "Arte e Immagine",
     "class": "Terza",
     "type": "Attività interattiva",
@@ -836,12 +861,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione barocco terza media",
+    "topic": "Missione barocco terza media",
     "description": ""
   },
   {
     "id": "sistema-nervoso-accademia-magica-Copia",
-    "title": "sistema nervoso accademia magica",
+    "title": "Sistema nervoso accademia magica",
     "subject": "Scienze",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -856,12 +881,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "sistema nervoso accademia magica",
+    "topic": "Sistema nervoso accademia magica",
     "description": ""
   },
   {
     "id": "the-music-club-arrangiamenti",
-    "title": "the music club arrangiamenti",
+    "title": "The music club arrangiamenti",
     "subject": "Musica",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -876,14 +901,14 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "the music club arrangiamenti",
+    "topic": "The music club arrangiamenti",
     "description": ""
   },
   {
     "id": "marat-il-caso-del-1793",
-    "title": "marat il caso del 1793",
+    "title": "Marat il caso del 1793",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/marat-il-caso-del-1793/",
@@ -894,16 +919,17 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "marat il caso del 1793",
+    "topic": "Marat il caso del 1793",
     "description": ""
   },
   {
     "id": "marat-1793",
-    "title": "marat 1793",
+    "title": "Marat 1793",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/marat-1793/",
@@ -914,14 +940,15 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
-    "topic": "marat 1793",
+    "topic": "Marat 1793",
     "description": ""
   },
   {
     "id": "missione-energia-terza-media",
-    "title": "missione energia terza media",
+    "title": "Missione energia terza media",
     "subject": "Tecnologia",
     "class": "Terza",
     "type": "Attività interattiva",
@@ -936,12 +963,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione energia terza media",
+    "topic": "Missione energia terza media",
     "description": ""
   },
   {
     "id": "formazione-ia-didattica",
-    "title": "formazione ia didattica",
+    "title": "Formazione ia didattica",
     "subject": "Progetti speciali",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -956,12 +983,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "formazione ia didattica",
+    "topic": "Formazione ia didattica",
     "description": ""
   },
   {
     "id": "english-easywrite",
-    "title": "english easywrite",
+    "title": "English easywrite",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -976,12 +1003,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "english easywrite",
+    "topic": "English easywrite",
     "description": ""
   },
   {
     "id": "missione-energia",
-    "title": "missione energia",
+    "title": "Missione energia",
     "subject": "Tecnologia",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -996,12 +1023,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione energia",
+    "topic": "Missione energia",
     "description": ""
   },
   {
     "id": "cigo-studio-paint",
-    "title": "cigo studio paint",
+    "title": "Cigo Studio Paint",
     "subject": "Strumenti digitali",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -1016,12 +1043,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "cigo studio paint",
+    "topic": "Cigo Studio Paint",
     "description": ""
   },
   {
     "id": "cigo-pdf-studio",
-    "title": "cigo pdf studio",
+    "title": "Cigo PDF Studio",
     "subject": "Strumenti digitali",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -1036,14 +1063,14 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "cigo pdf studio",
+    "topic": "Cigo PDF Studio",
     "description": ""
   },
   {
     "id": "Arte-della-Mesopotamia-Lezione-bilingue-italiano-e-arabo",
     "title": "Arte della Mesopotamia Lezione bilingue italiano e arabo",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Arte-della-Mesopotamia-Lezione-bilingue-italiano-e-arabo/",
@@ -1054,7 +1081,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Proposta da verificare"
     },
     "topic": "Arte della Mesopotamia Lezione bilingue italiano e arabo",
     "description": ""
@@ -1101,7 +1129,7 @@
   },
   {
     "id": "cigo-english-manga-food-drink-Copia",
-    "title": "cigo english manga food drink",
+    "title": "Cigo english manga food drink",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -1116,12 +1144,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "cigo english manga food drink",
+    "topic": "Cigo english manga food drink",
     "description": ""
   },
   {
     "id": "missione-puccini-open-day",
-    "title": "missione puccini open day",
+    "title": "Missione Puccini – Open Day",
     "subject": "Progetti speciali",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -1136,7 +1164,7 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione puccini open day",
+    "topic": "Missione Puccini – Open Day",
     "description": ""
   },
   {
@@ -1161,7 +1189,7 @@
   },
   {
     "id": "mission-english-cigo",
-    "title": "mission english cigo",
+    "title": "Mission english cigo",
     "subject": "Inglese",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -1176,12 +1204,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "mission english cigo",
+    "topic": "Mission english cigo",
     "description": ""
   },
   {
     "id": "missione-musica-cigo",
-    "title": "missione musica cigo",
+    "title": "Missione musica cigo",
     "subject": "Musica",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -1196,12 +1224,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione musica cigo",
+    "topic": "Missione musica cigo",
     "description": ""
   },
   {
     "id": "history-quest-cinquecento-Copia",
-    "title": "history quest cinquecento",
+    "title": "History Quest – Il Cinquecento",
     "subject": "Storia",
     "class": "Seconda",
     "type": "Quiz",
@@ -1216,12 +1244,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "history quest cinquecento",
+    "topic": "History Quest – Il Cinquecento",
     "description": ""
   },
   {
     "id": "cigo-studio-tecnologia-3d",
-    "title": "cigo studio tecnologia 3d",
+    "title": "Cigo studio tecnologia 3d",
     "subject": "Tecnologia",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -1236,7 +1264,7 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "cigo studio tecnologia 3d",
+    "topic": "Cigo studio tecnologia 3d",
     "description": ""
   },
   {
@@ -1261,7 +1289,7 @@
   },
   {
     "id": "Missione-Francese-Tu-parles-d-j-fran-ais-",
-    "title": "Missione Francese Tu parles d j fran ais",
+    "title": "Missione Francese – Tu parles déjà français ?",
     "subject": "Francese",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -1276,12 +1304,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "Missione Francese Tu parles d j fran ais",
+    "topic": "Missione Francese – Tu parles déjà français ?",
     "description": ""
   },
   {
     "id": "cigo-missione-matematica-Copia",
-    "title": "cigo missione matematica",
+    "title": "Missione Matematica – La bilancia",
     "subject": "Matematica",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -1296,7 +1324,7 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "cigo missione matematica",
+    "topic": "Missione Matematica – La bilancia",
     "description": ""
   },
   {
@@ -1341,7 +1369,7 @@
   },
   {
     "id": "petrolio-quest",
-    "title": "petrolio quest",
+    "title": "Petrolio Quest – Estrazione, trasporto e raffinazione",
     "subject": "Tecnologia",
     "class": "Terza",
     "type": "Quiz",
@@ -1356,7 +1384,7 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "petrolio quest",
+    "topic": "Petrolio Quest – Estrazione, trasporto e raffinazione",
     "description": ""
   },
   {
@@ -1381,8 +1409,8 @@
   },
   {
     "id": "The-Charter-The-Crown-Magna-Carta-Quest",
-    "title": "The Charter The Crown Magna Carta Quest",
-    "subject": "Arte e Immagine",
+    "title": "The Charter & The Crown – Magna Carta Quest",
+    "subject": "Inglese",
     "class": "Seconda",
     "type": "Quiz",
     "status": "Da verificare",
@@ -1396,12 +1424,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "The Charter The Crown Magna Carta Quest",
+    "topic": "The Charter & The Crown – Magna Carta Quest",
     "description": ""
   },
   {
     "id": "voce-in-testo-cigo-studio",
-    "title": "voce in testo cigo studio",
+    "title": "Voce in testo – Cigo Studio",
     "subject": "Strumenti digitali",
     "class": "Da classificare",
     "type": "Risorsa digitale",
@@ -1416,12 +1444,12 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "voce in testo cigo studio",
+    "topic": "Voce in testo – Cigo Studio",
     "description": ""
   },
   {
     "id": "missione-scienze-miscugli",
-    "title": "missione scienze miscugli",
+    "title": "Missione Scienze – I miscugli",
     "subject": "Scienze",
     "class": "Da classificare",
     "type": "Attività interattiva",
@@ -1436,7 +1464,7 @@
       "credits": "Da controllare",
       "link": "Da controllare"
     },
-    "topic": "missione scienze miscugli",
+    "topic": "Missione Scienze – I miscugli",
     "description": ""
   }
 ]
