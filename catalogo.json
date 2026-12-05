@@ -15,7 +15,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Il Futurismo – Quiz",
     "description": ""
@@ -36,7 +36,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Keith Haring – Quiz",
     "description": ""
@@ -57,7 +57,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Keith Haring",
     "description": ""
@@ -78,7 +78,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Vincent van Gogh – Notte stellata",
     "description": ""
@@ -99,7 +99,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Il Neoclassicismo – Jacques-Louis David",
     "description": ""
@@ -120,7 +120,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Il Romanticismo – La Libertà che guida il popolo",
     "description": ""
@@ -141,7 +141,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Picasso, Guernica e il Cubismo",
     "description": ""
@@ -162,7 +162,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Pablo Picasso – Guernica",
     "description": ""
@@ -183,7 +183,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Il Romanticismo – Francesco Hayez",
     "description": ""
@@ -204,7 +204,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "L’arte degenerata",
     "description": ""
@@ -213,7 +213,7 @@
     "id": "giotto-sanfrancesco",
     "title": "Giotto e San Francesco",
     "subject": "Arte e Immagine",
-    "class": "Terza",
+    "class": "Seconda",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/giotto-sanfrancesco/",
@@ -246,7 +246,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Preistoria",
     "description": ""
@@ -266,7 +266,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "TriviArt – Classe prima",
     "description": ""
@@ -275,7 +276,7 @@
     "id": "TRIVIART---SPECIALE-BAROCCO",
     "title": "TriviArt – Speciale Barocco",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/TRIVIART---SPECIALE-BAROCCO/",
@@ -286,7 +287,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "TriviArt – Speciale Barocco",
     "description": ""
@@ -295,7 +297,7 @@
     "id": "Termi-Arte",
     "title": "Termi Arte",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Tutte",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Termi-Arte/",
@@ -306,7 +308,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Termi Arte",
     "description": ""
@@ -348,7 +351,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Eugène Delacroix",
     "description": ""
@@ -378,7 +381,7 @@
     "id": "CIMABUE_GIOTTO",
     "title": "Cimabue e Giotto",
     "subject": "Arte e Immagine",
-    "class": "Terza",
+    "class": "Seconda",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/CIMABUE_GIOTTO/",
@@ -399,7 +402,7 @@
     "id": "giotto-scrovegni-quiz",
     "title": "Giotto e la Cappella degli Scrovegni – Quiz",
     "subject": "Arte e Immagine",
-    "class": "Terza",
+    "class": "Seconda",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/giotto-scrovegni-quiz/",
@@ -494,7 +497,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Quiz preistoria wikimedia",
     "description": ""
@@ -536,7 +539,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Viaggio arte antica",
     "description": ""
@@ -660,7 +663,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Detective impressionismo",
     "description": ""
@@ -681,7 +684,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Tracce impressionismo",
     "description": ""
@@ -702,7 +705,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Preistoria bilingue",
     "description": ""
@@ -723,7 +726,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione preistoria bilingue",
     "description": ""
@@ -827,7 +830,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione Preistoria",
     "description": ""
@@ -836,7 +839,7 @@
     "id": "barocco-bernini-caravaggio",
     "title": "Barocco bernini caravaggio",
     "subject": "Arte e Immagine",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/barocco-bernini-caravaggio/",
@@ -847,7 +850,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Barocco bernini caravaggio",
     "description": ""
@@ -867,7 +871,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione barocco terza media",
     "description": ""
@@ -928,7 +933,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Marat il caso del 1793",
     "description": ""
@@ -949,7 +954,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Marat 1793",
     "description": ""
@@ -1091,7 +1096,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Arte della Mesopotamia Lezione bilingue italiano e arabo",
     "description": ""
