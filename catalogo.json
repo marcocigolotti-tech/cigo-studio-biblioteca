@@ -1532,7 +1532,7 @@
   },
   {
     "id": "yukai-preistoria-43d-4mkt-msr",
-    "title": "La Preistoria – Cruciverba",
+    "title": "Arte della Preistoria – Cruciverba",
     "subject": "Arte e Immagine",
     "class": "Prima",
     "type": "Cruciverba",
@@ -1545,6 +1545,9 @@
       "link": "Da verificare",
       "classification": "Classe confermata dal docente"
     },
-    "description": "Cruciverba di ripasso su Yukai."
+    "description": "Cruciverba di ripasso su Yukai.",
+    "cover": "preistoria-cruciverba.webp",
+    "qr": "preistoria-qr.png",
+    "author": "Prof. Marco Cigolotti – Cigo Studio"
   }
 ]
