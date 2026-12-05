@@ -356,7 +356,7 @@
     "id": "ARTE-PALEOCRISTIANA",
     "title": "L’arte paleocristiana",
     "subject": "Arte e Immagine",
-    "class": "Prima",
+    "class": "Seconda",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/ARTE-PALEOCRISTIANA/",
@@ -368,7 +368,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "L’arte paleocristiana",
     "description": ""
@@ -500,7 +500,7 @@
     "id": "quiz-arte-paleocristiana",
     "title": "Quiz arte paleocristiana",
     "subject": "Arte e Immagine",
-    "class": "Prima",
+    "class": "Seconda",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/quiz-arte-paleocristiana/",
@@ -512,7 +512,7 @@
       "accessibility": "Da controllare",
       "credits": "Da controllare",
       "link": "Da controllare",
-      "classification": "Proposta da verificare"
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Quiz arte paleocristiana",
     "description": ""
