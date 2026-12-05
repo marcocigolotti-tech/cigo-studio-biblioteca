@@ -1529,5 +1529,22 @@
     },
     "topic": "Missione Scienze – I miscugli",
     "description": ""
+  },
+  {
+    "id": "yukai-preistoria-43d-4mkt-msr",
+    "title": "La Preistoria – Cruciverba",
+    "subject": "Arte e Immagine",
+    "class": "Prima",
+    "type": "Cruciverba",
+    "topic": "Preistoria",
+    "url": "https://app.yukai.it/gioca/43d-4mkt-msr?always_guest=true",
+    "repository": "",
+    "materials": [],
+    "status": "Da verificare",
+    "review": {
+      "link": "Da verificare",
+      "classification": "Classe confermata dal docente"
+    },
+    "description": "Cruciverba di ripasso su Yukai."
   }
 ]
