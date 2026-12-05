@@ -423,7 +423,7 @@
     "id": "quiz-liszt-romanticismo",
     "title": "Franz Liszt e il Romanticismo musicale – Quiz",
     "subject": "Musica",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/quiz-liszt-romanticismo/",
@@ -434,7 +434,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Franz Liszt e il Romanticismo musicale – Quiz",
     "description": ""
@@ -548,7 +549,7 @@
     "id": "missione_statistica",
     "title": "Missione statistica",
     "subject": "Matematica",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/missione_statistica/",
@@ -559,7 +560,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione statistica",
     "description": ""
@@ -568,7 +570,7 @@
     "id": "missione-storia-476-1804",
     "title": "Missione storia 476 1804",
     "subject": "Storia",
-    "class": "Da classificare",
+    "class": "Seconda",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/missione-storia-476-1804/",
@@ -579,7 +581,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione storia 476 1804",
     "description": ""
@@ -767,7 +770,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Quiz icdl intelligenza artificiale",
     "description": ""
@@ -881,7 +885,7 @@
     "id": "sistema-nervoso-accademia-magica-Copia",
     "title": "Sistema nervoso accademia magica",
     "subject": "Scienze",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/sistema-nervoso-accademia-magica-Copia/",
@@ -892,7 +896,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Sistema nervoso accademia magica",
     "description": ""
@@ -901,7 +906,7 @@
     "id": "the-music-club-arrangiamenti",
     "title": "The music club arrangiamenti",
     "subject": "Musica",
-    "class": "Da classificare",
+    "class": "Tutte",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/the-music-club-arrangiamenti/",
@@ -912,7 +917,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "The music club arrangiamenti",
     "description": ""
@@ -974,7 +980,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione energia terza media",
     "description": ""
@@ -1024,7 +1031,7 @@
     "id": "missione-energia",
     "title": "Missione energia",
     "subject": "Tecnologia",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/missione-energia/",
@@ -1035,7 +1042,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione energia",
     "description": ""
@@ -1055,7 +1063,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Cigo Studio Paint",
     "description": ""
@@ -1075,7 +1084,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Cigo PDF Studio",
     "description": ""
@@ -1105,7 +1115,7 @@
     "id": "Classificazione-dei-viventi-",
     "title": "Classificazione dei viventi",
     "subject": "Scienze",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Classificazione-dei-viventi-/",
@@ -1116,7 +1126,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Classificazione dei viventi",
     "description": ""
@@ -1125,7 +1136,7 @@
     "id": "Classificazione-dei-viventi-Italiano-Arabo",
     "title": "Classificazione dei viventi Italiano Arabo",
     "subject": "Scienze",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Classificazione-dei-viventi-Italiano-Arabo/",
@@ -1136,7 +1147,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Classificazione dei viventi Italiano Arabo",
     "description": ""
@@ -1177,7 +1189,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Missione Puccini – Open Day",
     "description": ""
@@ -1197,7 +1210,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "CIGO CAA STUDIO",
     "description": ""
@@ -1227,7 +1241,7 @@
     "id": "missione-musica-cigo",
     "title": "Missione musica cigo",
     "subject": "Musica",
-    "class": "Da classificare",
+    "class": "Tutte",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/missione-musica-cigo/",
@@ -1238,7 +1252,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione musica cigo",
     "description": ""
@@ -1247,7 +1262,7 @@
     "id": "history-quest-cinquecento-Copia",
     "title": "History Quest – Il Cinquecento",
     "subject": "Storia",
-    "class": "Seconda",
+    "class": "Prima",
     "type": "Quiz",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/history-quest-cinquecento-Copia/",
@@ -1258,7 +1273,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "History Quest – Il Cinquecento",
     "description": ""
@@ -1267,7 +1283,7 @@
     "id": "cigo-studio-tecnologia-3d",
     "title": "Cigo studio tecnologia 3d",
     "subject": "Tecnologia",
-    "class": "Da classificare",
+    "class": "Terza",
     "type": "Risorsa digitale",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/cigo-studio-tecnologia-3d/",
@@ -1278,7 +1294,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Cigo studio tecnologia 3d",
     "description": ""
@@ -1308,7 +1325,7 @@
     "id": "Missione-Francese-Tu-parles-d-j-fran-ais-",
     "title": "Missione Francese – Tu parles déjà français ?",
     "subject": "Francese",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Missione-Francese-Tu-parles-d-j-fran-ais-/",
@@ -1319,7 +1336,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione Francese – Tu parles déjà français ?",
     "description": ""
@@ -1328,7 +1346,7 @@
     "id": "cigo-missione-matematica-Copia",
     "title": "Missione Matematica – La bilancia",
     "subject": "Matematica",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/cigo-missione-matematica-Copia/",
@@ -1339,7 +1357,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione Matematica – La bilancia",
     "description": ""
@@ -1359,7 +1378,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Missione Lettere Detective nel tempo e nello spazio",
     "description": ""
@@ -1368,7 +1388,7 @@
     "id": "Missione-Sport-Campione-in-azione-",
     "title": "Missione Sport Campione in azione",
     "subject": "Scienze motorie",
-    "class": "Da classificare",
+    "class": "Tutte",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/Missione-Sport-Campione-in-azione-/",
@@ -1379,7 +1399,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione Sport Campione in azione",
     "description": ""
@@ -1399,7 +1420,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Petrolio Quest – Estrazione, trasporto e raffinazione",
     "description": ""
@@ -1461,7 +1483,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Voce in testo – Cigo Studio",
     "description": ""
@@ -1470,7 +1493,7 @@
     "id": "missione-scienze-miscugli",
     "title": "Missione Scienze – I miscugli",
     "subject": "Scienze",
-    "class": "Da classificare",
+    "class": "Prima",
     "type": "Attività interattiva",
     "status": "Da verificare",
     "url": "https://marcocigolotti-tech.github.io/missione-scienze-miscugli/",
@@ -1481,7 +1504,8 @@
       "images": "Da controllare",
       "accessibility": "Da controllare",
       "credits": "Da controllare",
-      "link": "Da controllare"
+      "link": "Da controllare",
+      "classification": "Classe confermata dal docente"
     },
     "topic": "Missione Scienze – I miscugli",
     "description": ""
