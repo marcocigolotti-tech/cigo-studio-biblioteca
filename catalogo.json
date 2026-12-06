@@ -1386,7 +1386,7 @@
   {
     "id": "Missione-Lettere-Detective-nel-tempo-e-nello-spazio",
     "title": "Missione Lettere Detective nel tempo e nello spazio",
-    "subject": "Italiano e Geografia",
+    "subject": "Italiano",
     "class": "Da classificare",
     "type": "Attività interattiva",
     "status": "Da verificare",
@@ -1402,7 +1402,12 @@
       "classification": "In attesa di indicazioni del docente"
     },
     "topic": "Missione Lettere Detective nel tempo e nello spazio",
-    "description": ""
+    "description": "",
+    "subjects": [
+      "Italiano",
+      "Storia",
+      "Geografia"
+    ]
   },
   {
     "id": "Missione-Sport-Campione-in-azione-",
