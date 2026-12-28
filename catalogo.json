@@ -1554,5 +1554,131 @@
     "cover": "preistoria-cruciverba.webp",
     "qr": "preistoria-qr.png",
     "author": "Prof. Marco Cigolotti – Cigo Studio"
+  },
+  {
+    "id": "lucca-tesori-arte-Copia",
+    "title": "Lucca – Tesori d’arte · Verifica digitale",
+    "subject": "Arte e Immagine",
+    "class": "Seconda",
+    "type": "Quiz",
+    "status": "Da verificare",
+    "url": "https://marcocigolotti-tech.github.io/lucca-tesori-arte-Copia/",
+    "repository": "https://github.com/marcocigolotti-tech/lucca-tesori-arte-Copia",
+    "materials": [],
+    "review": {
+      "status": "Da verificare",
+      "images": "Da controllare",
+      "accessibility": "Da controllare",
+      "credits": "Da controllare",
+      "link": "Pubblicazione GitHub Pages confermata; apertura nel browser da verificare",
+      "classification": "Proposta da confermare dal docente"
+    },
+    "topic": "Visita didattica a Lucca",
+    "description": "Verifica interattiva sui monumenti e sulle opere d'arte della visita didattica a Lucca."
+  },
+  {
+    "id": "lucca-tesori-arte-fila-b-Copia",
+    "title": "Lucca – Tesori d’arte · Fila B (BES/DSA)",
+    "subject": "Arte e Immagine",
+    "class": "Seconda",
+    "type": "Quiz",
+    "status": "Da verificare",
+    "url": "https://marcocigolotti-tech.github.io/lucca-tesori-arte-fila-b-Copia/",
+    "repository": "https://github.com/marcocigolotti-tech/lucca-tesori-arte-fila-b-Copia",
+    "materials": [],
+    "review": {
+      "status": "Da verificare",
+      "images": "Da controllare",
+      "accessibility": "Da controllare",
+      "credits": "Da controllare",
+      "link": "Pubblicazione GitHub Pages confermata; apertura nel browser da verificare",
+      "classification": "Proposta da confermare dal docente"
+    },
+    "topic": "Visita didattica a Lucca",
+    "description": "Verifica facilitata, con risposte ridotte e strumenti di accessibilità."
+  },
+  {
+    "id": "cigo-studio-paint-lab",
+    "title": "Cigo Studio Paint LAB – Sperimentale",
+    "subject": "Strumenti digitali",
+    "class": "Tutte",
+    "type": "Risorsa digitale",
+    "status": "Da verificare",
+    "url": "https://marcocigolotti-tech.github.io/cigo-studio-paint-lab/",
+    "repository": "https://github.com/marcocigolotti-tech/cigo-studio-paint-lab",
+    "materials": [],
+    "review": {
+      "status": "Da verificare",
+      "images": "Da controllare",
+      "accessibility": "Da controllare",
+      "credits": "Da controllare",
+      "link": "Pubblicazione GitHub Pages confermata; apertura nel browser da verificare",
+      "classification": "Proposta da confermare dal docente"
+    },
+    "topic": "Pittura digitale",
+    "description": "Laboratorio sperimentale dedicato alle tecniche pittoriche digitali, in particolare alla pittura a olio."
+  },
+  {
+    "id": "il-segreto-delle-piramidi-di-giza",
+    "title": "Il segreto delle piramidi di Giza",
+    "subject": "Arte e Immagine",
+    "class": "Prima",
+    "type": "Attività interattiva",
+    "status": "Da verificare",
+    "url": "https://marcocigolotti-tech.github.io/il-segreto-delle-piramidi-di-giza/",
+    "repository": "https://github.com/marcocigolotti-tech/il-segreto-delle-piramidi-di-giza",
+    "materials": [],
+    "review": {
+      "status": "Da verificare",
+      "images": "Da controllare",
+      "accessibility": "Da controllare",
+      "credits": "Da controllare",
+      "link": "Pubblicazione GitHub Pages confermata; apertura nel browser da verificare",
+      "classification": "Proposta da confermare dal docente"
+    },
+    "topic": "Arte egizia",
+    "description": "Fumetto didattico interattivo in cinque tavole, con dialoghi audio sincronizzati e nuvolette cliccabili."
+  },
+  {
+    "id": "emozionarte",
+    "title": "EmozionArte – Il museo magico delle emozioni",
+    "subject": "Arte e Immagine",
+    "class": "Prima",
+    "type": "Attività interattiva",
+    "status": "Da verificare",
+    "url": "https://marcocigolotti-tech.github.io/emozionarte/",
+    "repository": "https://github.com/marcocigolotti-tech/emozionarte",
+    "materials": [],
+    "review": {
+      "status": "Da verificare",
+      "images": "Da controllare",
+      "accessibility": "Da controllare",
+      "credits": "Da controllare",
+      "link": "Pubblicazione GitHub Pages confermata; apertura nel browser da verificare",
+      "classification": "Proposta da confermare dal docente"
+    },
+    "topic": "Arte ed emozioni",
+    "description": "Percorso interattivo tra opere d'arte, creatività ed emozioni, pensato anche per la continuità con la scuola primaria."
+  },
+  {
+    "id": "neoclassicismo-impara-giocando",
+    "title": "Neoclassicismo – Impara giocando (BES/DSA)",
+    "subject": "Arte e Immagine",
+    "class": "Terza",
+    "type": "Quiz",
+    "status": "Da verificare",
+    "url": "https://marcocigolotti-tech.github.io/neoclassicismo-impara-giocando/",
+    "repository": "https://github.com/marcocigolotti-tech/neoclassicismo-impara-giocando",
+    "materials": [],
+    "review": {
+      "status": "Da verificare",
+      "images": "Da controllare",
+      "accessibility": "Da controllare",
+      "credits": "Da controllare",
+      "link": "Pubblicazione GitHub Pages confermata; apertura nel browser da verificare",
+      "classification": "Proposta da confermare dal docente"
+    },
+    "topic": "Rococò, Neoclassicismo, David e Canova",
+    "description": "Quiz inclusivo con 75 domande, immagini, lettura vocale e correzioni guidate."
   }
 ]
