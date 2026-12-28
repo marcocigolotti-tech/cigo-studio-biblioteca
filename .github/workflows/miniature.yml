@@ -56,21 +56,19 @@ jobs:
                     const o=document.elementFromPoint(x,y);
                     return o && (e===o||e.contains(o)||o.contains(e));
                   };
-                  const candidates=Array.from(document.querySelectorAll('img,canvas,svg,video,[class*=hero],[class*=banner],[class*=cover]')).filter(e=>{
+                  const candidates=Array.from(document.querySelectorAll('img,svg,video,[class*=hero],[class*=banner],[class*=cover]')).filter(e=>{
                     if(!visible(e))return false;
                     const t=[e.getAttribute('src'),e.getAttribute('alt'),e.id,e.className?.baseVal??e.className].join(' ').toLowerCase();
                     if(/logo|stemma|brand|istituto|avatar|favicon|icon|spinner|loading|placeholder/.test(t))return false;
                     if(e.tagName==='IMG')return e.complete&&e.naturalWidth>100&&e.naturalHeight>75;
-                    if(e.tagName==='CANVAS'||e.tagName==='SVG'||e.tagName==='VIDEO')return true;
+                    if(e.tagName==='SVG'||e.tagName==='VIDEO')return true;
                     return getComputedStyle(e).backgroundImage!=='none';
                   }).map(e=>{const r=e.getBoundingClientRect();return {r,score:Math.min(r.width,W)*Math.min(r.height,H)*(r.top<400?1.5:1)};}).sort((a,b)=>b.score-a.score);
                   let r=candidates[0]?.r;
                   if(!r){
-                    const h=Array.from(document.querySelectorAll('h1,h2,[role=heading]')).find(e=>{const r=e.getBoundingClientRect();return r.height>12&&r.width>30&&r.top>=0&&r.top<450&&getComputedStyle(e).visibility!=='hidden'&&getComputedStyle(e).display!=='none';});
-                    const b=h?.getBoundingClientRect();
-                    const centerX=b?b.left+b.width/2:W/2, centerY=b?b.top+180:Math.min(300,H/2);
-                    const width=Math.min(W,680),height=Math.min(H,510);
-                    r={left:centerX-width/2,top:centerY-height/2,width,height,bottom:centerY+height/2,right:centerX+width/2};
+                    // Per le interfacce senza illustrazioni: l'intestazione e i primi controlli, non un canvas vuoto.
+                    const width=W,height=Math.min(H,620);
+                    r={left:0,top:0,width,height,bottom:height,right:width};
                   }
                   let left=Math.max(0,r.left),top=Math.max(0,r.top),right=Math.min(W,r.right),bottom=Math.min(H,r.bottom);
                   if(right-left<120||bottom-top<90){left=160;top=40;right=920;bottom=610;}
