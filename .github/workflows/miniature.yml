@@ -1,0 +1,103 @@
+name: Genera miniature delle applicazioni
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/miniature.yml']
+permissions:
+  contents: write
+concurrency:
+  group: miniature-biblioteca
+  cancel-in-progress: false
+jobs:
+  miniature:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright sharp
+      - run: npx playwright install --with-deps chromium
+      - name: Ritaglia le schermate di apertura pubbliche
+        shell: bash
+        run: |
+          cat > /tmp/miniature-cigo.cjs <<'EOF'
+          const fs = require('node:fs/promises');
+          const path = require('node:path');
+          const { chromium } = require(process.cwd()+'/node_modules/playwright');
+          const sharp = require(process.cwd()+'/node_modules/sharp');
+          const owner = 'marcocigolotti-tech.github.io';
+          const dir = 'assets/activity-thumbs';
+          const main = async () => {
+            const catalog = JSON.parse(await fs.readFile('catalogo.json', 'utf8'));
+            await fs.mkdir(dir, {recursive:true});
+            const browser = await chromium.launch({headless:true});
+            const report = {generated:[], failed:[], retained:[]};
+            const entries = catalog.filter(x => {
+              if (x.cover) { report.retained.push(x.id); return false; }
+              try { return new URL(x.url).hostname===owner && /^https:\/\//.test(x.url) && /^[a-zA-Z0-9_-]+$/.test(x.id); } catch {return false;}
+            });
+            async function capture(item) {
+              const context = await browser.newContext({viewport:{width:1080,height:820},deviceScaleFactor:1,locale:'it-IT',permissions:[],bypassCSP:false});
+              const page = await context.newPage();
+              try {
+                const response = await page.goto(item.url, {waitUntil:'domcontentloaded',timeout:30000});
+                if (!response || !response.ok()) throw new Error('HTTP '+(response?.status() ?? 'no response'));
+                await page.waitForLoadState('networkidle',{timeout:4000}).catch(()=>{});
+                await page.waitForTimeout(800);
+                const clip = await page.evaluate(() => {
+                  const W=innerWidth,H=innerHeight;
+                  const visible=e=>{
+                    const r=e.getBoundingClientRect(),s=getComputedStyle(e);
+                    if(r.width<120||r.height<100||r.bottom<20||r.top>H-25||r.right<20||r.left>W-25||s.display==='none'||s.visibility==='hidden'||Number(s.opacity)<.1)return false;
+                    const x=Math.min(W-2,Math.max(2,r.left+r.width/2)),y=Math.min(H-2,Math.max(2,r.top+r.height/2));
+                    const o=document.elementFromPoint(x,y);
+                    return o && (e===o||e.contains(o)||o.contains(e));
+                  };
+                  const candidates=Array.from(document.querySelectorAll('img,canvas,svg,video,[class*=hero],[class*=banner],[class*=cover]')).filter(e=>{
+                    if(!visible(e))return false;
+                    const t=[e.getAttribute('src'),e.getAttribute('alt'),e.id,e.className?.baseVal??e.className].join(' ').toLowerCase();
+                    if(/logo|stemma|brand|istituto|avatar|favicon|icon|spinner|loading|placeholder/.test(t))return false;
+                    if(e.tagName==='IMG')return e.complete&&e.naturalWidth>100&&e.naturalHeight>75;
+                    if(e.tagName==='CANVAS'||e.tagName==='SVG'||e.tagName==='VIDEO')return true;
+                    return getComputedStyle(e).backgroundImage!=='none';
+                  }).map(e=>{const r=e.getBoundingClientRect();return {r,score:Math.min(r.width,W)*Math.min(r.height,H)*(r.top<400?1.5:1)};}).sort((a,b)=>b.score-a.score);
+                  let r=candidates[0]?.r;
+                  if(!r){
+                    const h=Array.from(document.querySelectorAll('h1,h2,[role=heading]')).find(e=>{const r=e.getBoundingClientRect();return r.height>12&&r.width>30&&r.top>=0&&r.top<450&&getComputedStyle(e).visibility!=='hidden'&&getComputedStyle(e).display!=='none';});
+                    const b=h?.getBoundingClientRect();
+                    const centerX=b?b.left+b.width/2:W/2, centerY=b?b.top+180:Math.min(300,H/2);
+                    const width=Math.min(W,680),height=Math.min(H,510);
+                    r={left:centerX-width/2,top:centerY-height/2,width,height,bottom:centerY+height/2,right:centerX+width/2};
+                  }
+                  let left=Math.max(0,r.left),top=Math.max(0,r.top),right=Math.min(W,r.right),bottom=Math.min(H,r.bottom);
+                  if(right-left<120||bottom-top<90){left=160;top=40;right=920;bottom=610;}
+                  const width=right-left,height=bottom-top;
+                  return {x:Math.round(left),y:Math.round(top),width:Math.max(1,Math.floor(width)),height:Math.max(1,Math.floor(height))};
+                });
+                const buffer=await page.screenshot({clip,animations:'disabled',timeout:15000});
+                await sharp(buffer).resize(320,240,{fit:'contain',background:'#f7f5ef'}).webp({quality:84}).toFile(path.join(dir,item.id+'.webp'));
+                report.generated.push(item.id);
+                console.log('OK '+item.id);
+              } catch(e) {report.failed.push({id:item.id,error:String(e.message||e)});console.log('NON DISPONIBILE '+item.id+': '+e.message);}
+              finally {await context.close();}
+            }
+            let cursor=0;
+            await Promise.all(Array.from({length:4},async()=>{while(cursor<entries.length){const item=entries[cursor++];await capture(item);}}));
+            await browser.close();
+            await fs.writeFile(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n');
+            if(!report.generated.length)throw Error('Nessuna miniatura generata');
+          };
+          main().catch(e=>{console.error(e);process.exit(1);});
+          EOF
+          node /tmp/miniature-cigo.cjs
+      - name: Salva solamente le miniature nella biblioteca
+        run: |
+          git config user.name "Cigo Studio – miniature"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-thumbs
+          git diff --cached --quiet && exit 0
+          git commit -m "Genera miniature delle schermate di apertura"
+          git push origin HEAD:main
